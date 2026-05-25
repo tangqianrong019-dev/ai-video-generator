@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+
+# Virtualenv
+venv/
+.env
+
+# Database
+*.db
+*.db-journal
+
+# IDE
+.vscode/
+.idea/
+
+# Node
+node_modules/
+dist/
+
+# Videos generated
+backend/videos/*.mp4
+backend/videos/*.tmp.mp4
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
