@@ -58,3 +58,12 @@ class VideoOut(BaseModel):
 class VideoUpdate(BaseModel):
     status: Optional[str] = None
     video_url: Optional[str] = None
+
+
+# --- V2 Smart Video ---
+class VideoGenerateV2(BaseModel):
+    topic: str
+    style: str = "写实"
+    width: int = 1920
+    height: int = 1080
+    duration: int = 0  # 0 = auto, >0 = target duration in seconds

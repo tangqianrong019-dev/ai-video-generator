@@ -10,6 +10,22 @@ import AdminPage from './pages/AdminPage'
 export default function App() {
   const [user, setUser] = useState<User | null>(getStoredUser);
 
+  // On mount, refresh user data from server to get latest is_admin
+  useEffect(() => {
+    const token = localStorage.getItem('token');
+    if (token && !getStoredUser()?.is_admin) {
+      fetch('/api/auth/me', { headers: { Authorization: 'Bearer ' + token } })
+        .then(r => r.ok ? r.json() : null)
+        .then(data => {
+          if (data) {
+            localStorage.setItem('user', JSON.stringify(data));
+            setUser(data);
+          }
+        })
+        .catch(() => {});
+    }
+  }, []);
+
   useEffect(() => {
     const onStorage = () => setUser(getStoredUser());
     window.addEventListener('storage', onStorage);

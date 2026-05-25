@@ -80,6 +80,17 @@ export async function generateVideo(data: {
   return res.json();
 }
 
+export async function generateVideoV2(data: {
+  topic: string; style: string; width: number; height: number; duration?: number;
+}): Promise<VideoTask> {
+  const res = await fetch(`${BASE}/api/videos/generate-v2`, {
+    method: 'POST', headers: headers(),
+    body: JSON.stringify(data),
+  });
+  if (!res.ok) throw new Error((await res.json()).detail);
+  return res.json();
+}
+
 export async function getMyVideos(): Promise<VideoTask[]> {
   const res = await fetch(`${BASE}/api/videos`, { headers: headers() });
   if (!res.ok) throw new Error('Failed to fetch videos');

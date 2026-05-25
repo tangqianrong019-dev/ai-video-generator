@@ -21,8 +21,17 @@ node_modules/
 dist/
 
 # Videos generated
-backend/videos/*.mp4
-backend/videos/*.tmp.mp4
+backend/videos/
+backend/app.db*
+backend/*.db
+
+# Temp scripts
+push.py
+speed_test.py
+test_*.py
+set_admin.py
+upload_to_github.py
+list_repos.py
 
 # OS
 .DS_Store

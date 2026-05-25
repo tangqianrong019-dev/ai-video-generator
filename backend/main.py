@@ -9,9 +9,10 @@ from database import engine, Base, get_db
 from models import User, VideoTask
 from schemas import (
     UserRegister, UserLogin, UserOut, Token,
-    VideoGenerate, VideoOut, VideoUpdate,
+    VideoGenerate, VideoOut, VideoUpdate, VideoGenerateV2,
 )
 from auth import hash_password, verify_password, create_access_token, get_current_user, get_admin_user
+from video_gen_v2 import generate_video_v2
 
 Base.metadata.create_all(bind=engine)
 
@@ -229,6 +230,36 @@ def generate_video(
     video_url = generate_video_file(data.prompt, data.style, data.width, data.height, data.duration, task.id)
     task.video_url = video_url
     task.status = "completed"
+    db.commit()
+    db.refresh(task)
+
+    return VideoOut.model_validate(task)
+
+
+@app.post("/api/videos/generate-v2", response_model=VideoOut)
+async def generate_video_v2_endpoint(
+    data: VideoGenerateV2,
+    db: Session = Depends(get_db),
+    user: User = Depends(get_current_user),
+):
+    task = VideoTask(
+        user_id=user.id,
+        prompt=data.topic,
+        style=data.style,
+        width=data.width,
+        height=data.height,
+        duration=0,
+        status="processing",
+    )
+    db.add(task)
+    db.commit()
+    db.refresh(task)
+
+    video_url = await generate_video_v2(
+        data.topic, data.style, data.width, data.height, data.duration, task.id
+    )
+    task.video_url = video_url
+    task.status = "completed" if video_url else "failed"
     db.commit()
     db.refresh(task)
 
