@@ -1,0 +1,12 @@
+{
+  "name": "hongsuda-video-workflow",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Windows video acquisition, OpenFilm editing and narrated batch rendering workflow",
+  "scripts": {
+    "studio": "node vendor/openfilm/bin/openfilm.mjs",
+    "doctor:openfilm": "node vendor/openfilm/bin/openfilm.mjs doctor"
+  },
+  "engines": {"node": ">=22.2"},
+  "dependencies": {"playwright-core": "1.61.1"}
+}

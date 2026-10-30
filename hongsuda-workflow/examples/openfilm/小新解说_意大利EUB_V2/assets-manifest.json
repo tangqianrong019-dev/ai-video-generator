@@ -1,0 +1,142 @@
+[
+  {
+    "file": "background-music.wav",
+    "bytes": 21120044
+  },
+  {
+    "file": "cargo-air.mp4",
+    "bytes": 9307536
+  },
+  {
+    "file": "conveyor.mp4",
+    "bytes": 14613933
+  },
+  {
+    "file": "driving-ambition.mp3",
+    "bytes": 3270947
+  },
+  {
+    "file": "forklift.mp4",
+    "bytes": 29514233
+  },
+  {
+    "file": "parcel.mp4",
+    "bytes": 11745187
+  },
+  {
+    "file": "shinchan-preview.mp4",
+    "bytes": 6063070
+  },
+  {
+    "file": "sorting.mp4",
+    "bytes": 2827744
+  },
+  {
+    "file": "tape.mp4",
+    "bytes": 8152501
+  },
+  {
+    "file": "transition-sound.wav",
+    "bytes": 21120044
+  },
+  {
+    "file": "uk-sc.ttf",
+    "bytes": 106716
+  },
+  {
+    "file": "uk-voice-01.mp3",
+    "bytes": 32832
+  },
+  {
+    "file": "uk-voice-01.vtt",
+    "bytes": 339
+  },
+  {
+    "file": "uk-voice-02.mp3",
+    "bytes": 37728
+  },
+  {
+    "file": "uk-voice-02.vtt",
+    "bytes": 393
+  },
+  {
+    "file": "uk-voice-03.mp3",
+    "bytes": 54144
+  },
+  {
+    "file": "uk-voice-03.vtt",
+    "bytes": 465
+  },
+  {
+    "file": "uk-voice-04.mp3",
+    "bytes": 66816
+  },
+  {
+    "file": "uk-voice-04.vtt",
+    "bytes": 565
+  },
+  {
+    "file": "uk-voice-05.mp3",
+    "bytes": 46800
+  },
+  {
+    "file": "uk-voice-05.vtt",
+    "bytes": 311
+  },
+  {
+    "file": "uk-voice-06.mp3",
+    "bytes": 38880
+  },
+  {
+    "file": "uk-voice-06.vtt",
+    "bytes": 306
+  },
+  {
+    "file": "uk-voice-07.mp3",
+    "bytes": 78768
+  },
+  {
+    "file": "uk-voice-07.vtt",
+    "bytes": 636
+  },
+  {
+    "file": "uk-voice-08.mp3",
+    "bytes": 61488
+  },
+  {
+    "file": "uk-voice-08.vtt",
+    "bytes": 536
+  },
+  {
+    "file": "uk-voice-09.mp3",
+    "bytes": 47808
+  },
+  {
+    "file": "uk-voice-09.vtt",
+    "bytes": 374
+  },
+  {
+    "file": "uk-voice-10.mp3",
+    "bytes": 47376
+  },
+  {
+    "file": "uk-voice-10.vtt",
+    "bytes": 436
+  },
+  {
+    "file": "uk-voice-11.mp3",
+    "bytes": 60192
+  },
+  {
+    "file": "uk-voice-11.vtt",
+    "bytes": 519
+  },
+  {
+    "file": "uk-voice-12.mp3",
+    "bytes": 43056
+  },
+  {
+    "file": "uk-voice-12.vtt",
+    "bytes": 413
+  }
+]

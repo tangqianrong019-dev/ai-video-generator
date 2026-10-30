@@ -1,0 +1,27 @@
+.venv/
+node_modules/
+runtime/
+output/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+cookies*.txt
+*.key
+*.pem
+.film/
+credentials*
+*.mp4
+*.mov
+*.mkv
+*.mp3
+*.wav
+*.zip
+*.exe
+*.dll
+*.log
+
+# OpenFilm publishes its Studio UI here; preserve this required upstream runtime.
+!vendor/openfilm/studio/ui/dist/
+!vendor/openfilm/studio/ui/dist/**

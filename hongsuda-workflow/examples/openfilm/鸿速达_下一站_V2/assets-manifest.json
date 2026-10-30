@@ -1,0 +1,130 @@
+[
+  {
+    "file": "brand-sc.ttf",
+    "bytes": 69544
+  },
+  {
+    "file": "cargo-air.mp4",
+    "bytes": 9307536
+  },
+  {
+    "file": "cat-walk-arulo.mp3",
+    "bytes": 3969820
+  },
+  {
+    "file": "music-edit.wav",
+    "bytes": 6144044
+  },
+  {
+    "file": "night-port.mp4",
+    "bytes": 10037208
+  },
+  {
+    "file": "parcel.mp4",
+    "bytes": 11745187
+  },
+  {
+    "file": "port.mp4",
+    "bytes": 44988883
+  },
+  {
+    "file": "sound-design.wav",
+    "bytes": 6144044
+  },
+  {
+    "file": "vo-01.mp3",
+    "bytes": 14976
+  },
+  {
+    "file": "vo-01.vtt",
+    "bytes": 162
+  },
+  {
+    "file": "vo-02.mp3",
+    "bytes": 10656
+  },
+  {
+    "file": "vo-02.vtt",
+    "bytes": 114
+  },
+  {
+    "file": "vo-03.mp3",
+    "bytes": 10656
+  },
+  {
+    "file": "vo-03.vtt",
+    "bytes": 100
+  },
+  {
+    "file": "vo-04.mp3",
+    "bytes": 18864
+  },
+  {
+    "file": "vo-04.vtt",
+    "bytes": 188
+  },
+  {
+    "file": "vo-05.mp3",
+    "bytes": 7632
+  },
+  {
+    "file": "vo-05.vtt",
+    "bytes": 77
+  },
+  {
+    "file": "vo-06.mp3",
+    "bytes": 7344
+  },
+  {
+    "file": "vo-06.vtt",
+    "bytes": 63
+  },
+  {
+    "file": "vo-07.mp3",
+    "bytes": 7632
+  },
+  {
+    "file": "vo-07.vtt",
+    "bytes": 63
+  },
+  {
+    "file": "vo-08.mp3",
+    "bytes": 18432
+  },
+  {
+    "file": "vo-08.vtt",
+    "bytes": 188
+  },
+  {
+    "file": "vo-09.mp3",
+    "bytes": 13248
+  },
+  {
+    "file": "vo-09.vtt",
+    "bytes": 120
+  },
+  {
+    "file": "vo-10.mp3",
+    "bytes": 15984
+  },
+  {
+    "file": "vo-10.vtt",
+    "bytes": 182
+  },
+  {
+    "file": "warehouse.mp4",
+    "bytes": 10947634
+  },
+  {
+    "file": "lib/LICENSE.txt",
+    "bytes": 1081
+  },
+  {
+    "file": "lib/three.core.js",
+    "bytes": 1403455
+  },
+  {
+    "file": "lib/three.module.js",
+    "bytes": 603113
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "file": "air.mp4",
+    "bytes": 7657036
+  },
+  {
+    "file": "original-bed.wav",
+    "bytes": 5292044
+  },
+  {
+    "file": "parcel.mp4",
+    "bytes": 11745187
+  },
+  {
+    "file": "port.mp4",
+    "bytes": 44988883
+  },
+  {
+    "file": "voice-01.mp3",
+    "bytes": 19296
+  },
+  {
+    "file": "voice-01.vtt",
+    "bytes": 85
+  },
+  {
+    "file": "voice-02.mp3",
+    "bytes": 34272
+  },
+  {
+    "file": "voice-02.vtt",
+    "bytes": 112
+  },
+  {
+    "file": "voice-03.mp3",
+    "bytes": 27216
+  },
+  {
+    "file": "voice-03.vtt",
+    "bytes": 100
+  },
+  {
+    "file": "voice-04.mp3",
+    "bytes": 24624
+  },
+  {
+    "file": "voice-04.vtt",
+    "bytes": 100
+  },
+  {
+    "file": "voice-05.mp3",
+    "bytes": 33696
+  },
+  {
+    "file": "voice-05.vtt",
+    "bytes": 112
+  },
+  {
+    "file": "warehouse.mp4",
+    "bytes": 10947634
+  }
+]

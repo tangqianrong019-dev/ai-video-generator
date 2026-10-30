@@ -17,6 +17,18 @@
 
 ---
 
+## Windows 素材下载与鸿速达剪辑工作流
+
+本仓库另外保存了实际部署的 **OpenFilm + yt-dlp + edge-tts + FFmpeg** 工作流，包含工具源码快照、依赖、启动入口、HTML 剪辑工程和五条广告批量剪辑脚本。
+
+- [完整代码与部署说明](hongsuda-workflow/README.md)
+- [源码版本及文件校验清单](hongsuda-workflow/source-manifest.json)
+- [本次验证范围](hongsuda-workflow/VALIDATION.md)
+
+该 Windows 工作流与下方原有的 Web 应用分别运行；账号配置、浏览器缓存、影视素材及导出视频不包含在代码仓库中。
+
+---
+
 ## 项目概览
 
 这是一个**全栈 AI 视频自动生成平台**，参考 MoneyPrinterTurbo 的核心思路，从零实现完整的视频生产流水线。用户输入一个主题（例如"人工智能发展史"），系统自动完成：
